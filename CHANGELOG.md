@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.5.0] - 2026-12-14
+
+### Development
+
+- Replaced the `http-server` dependency with `scripts/serve.js`, a small
+  static file server that uses only Node.js built-in modules. `yarn start`
+  works as before, but the server now listens on `127.0.0.1` only, and does
+  not serve hidden files or directory listings. Set `PORT` to choose a port.
+- Added unit tests for the development server.
+
+### Dependency Updates
+
+- Fixed 13 Dependabot alerts in development dependencies by upgrading
+  `vitest`, `vite`, `cross-spawn`, `follow-redirects`, `brace-expansion`,
+  and `source-map-js`.
+
 ## [0.3.0] - 2026-04-10
 
 ### New Features

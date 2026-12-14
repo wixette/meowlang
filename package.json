@@ -11,18 +11,14 @@
     "lint:fix": "eslint . --fix",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
-    "start": "http-server . -c-1"
+    "start": "node scripts/serve.js"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "^4.1.12",
     "eslint": "^9.15.0",
-    "http-server": "^14.1.1",
     "vitest": "^4.1.12"
   },
   "dependencies": {
     "yargs": "^17.7.2"
-  },
-  "resolutions": {
-    "portfinder": "^1.0.38"
   }
 }
